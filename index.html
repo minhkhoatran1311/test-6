@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="css/gallery.css">
+  <script src="js/gallery.js"></script>
+</head>
+<body onload="addTabFocus()">
+  <main>
+    <h1>Accessible Interactive Photo Gallery</h1>
+    <div id="image">Hover over an image below to display here.</div>
+
+    <div class="gallery">
+      <img class="preview" src="https://picsum.photos/id/1018/600/400" alt="Mountain valley with a winding river under a cloudy sky" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="https://picsum.photos/id/1015/600/400" alt="Calm blue river flowing between steep rocky cliffs" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="https://picsum.photos/id/1016/600/400" alt="Reddish sandstone canyon walls under a clear sky" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="https://picsum.photos/id/1025/600/400" alt="Pug wrapped in a blanket looking at the camera" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="https://picsum.photos/id/1036/600/400" alt="Snow-covered mountain peaks under a bright blue sky" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="https://picsum.photos/id/1043/600/400" alt="Green pine forest beside a peaceful mountain lake" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    </div>
+  </main>
+</body>
+</html>
